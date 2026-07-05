@@ -147,6 +147,20 @@ The [INDUSTRY] space is fragmented across multiple solution categories, each ser
 
 ---
 
+## 🎨 [CATEGORY_4] - AI Ad Creative Generation
+
+### **Icon (icon.com)** - AI Ad Creative & UGC Production [CANONICAL]
+*[REF: icon-analysis.md] for complete analysis*
+
+- **Target Overlap**: Low (DTC e-commerce creative vs lead-gen attribution focus)
+- **Solution Overlap**: Low (ad creative production vs analytics/attribution platform)
+- **Scale**: Founded early 2025, Founders Fund backed, claimed $5M ARR in 30 days, $12M domain
+- **Key Strengths**: Premium brand, human UGC at $399/month, aggressive tool bundling, DTC-native creative velocity
+- **Key Limitations**: Pivoted from AI CMO to human UGC, no attribution depth, execution instability reported, unproven long-term
+- **Strategic Implication**: Validates AI creative demand but reinforces Elly's "attribution-first AI" positioning over bundled creative hype
+
+---
+
 ## 🎯 [CATEGORY_3] - Ad Management & Automation
 
 ### **Birch** - Ad Automation Platform [CANONICAL]
